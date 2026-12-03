@@ -9,11 +9,13 @@ Berth 的官方插件，源码在 [zqverse0/berth](https://github.com/zqverse0/b
 - `cline`
 - `codex`
 - `devices`
+- `exam`
 - `excalidraw`
 - `gh`
 - `grok`
 - `hermes`
 - `latex`
+- `notes`
 - `officecli`
 - `pi`
 - `smart-search`
