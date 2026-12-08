@@ -2,7 +2,7 @@
   "$schema": "urn:berth:tool-asset:1",
   "protocol": "berth.tool/1",
   "id": "claude",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "engines": {
     "berth": ">=0.37"
   },
@@ -99,6 +99,30 @@
             "windowMinutes": 10080
           }
         ]
+      },
+      "telemetry": {
+        "otlp": {
+          "logEvents": [
+            {
+              "eventName": "claude_code.api_request",
+              "modelAttribute": "model",
+              "inputAttribute": "input_tokens",
+              "outputAttribute": "output_tokens",
+              "cacheReadAttribute": "cache_read_tokens",
+              "cacheWriteAttribute": "cache_creation_tokens",
+              "ttftMsAttribute": "duration_ms"
+            }
+          ],
+          "toolEvents": [
+            {
+              "eventName": "claude_code.tool_result",
+              "toolAttribute": "tool_name",
+              "modelAttribute": "model",
+              "successAttribute": "success",
+              "durationMsAttribute": "duration_ms"
+            }
+          ]
+        }
       },
       "acp": true
     },
