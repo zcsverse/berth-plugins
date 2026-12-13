@@ -13,9 +13,11 @@ Berth 的官方插件，源码在 [zcsverse/berth](https://github.com/zcsverse/b
 - `gh`
 - `grok`
 - `hermes`
+- `kb-cards`
 - `latex`
 - `officecli`
 - `pi`
 - `smart-search`
 - `sounding`
 - `tailscale`
+- `translate`
